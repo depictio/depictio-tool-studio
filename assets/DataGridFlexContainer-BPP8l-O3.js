@@ -1,0 +1,1 @@
+import{j as n}from"./index-DzWtKypW.js";import{n as o}from"./JBrowseRenderer-CB9tUq3z.js";const r=o()({flexContainer:{display:"flex",flexDirection:"column"}});function l({children:e,style:s}){const{classes:t}=r();return n.jsx("div",{className:t.flexContainer,style:s,children:e})}export{l as D};
